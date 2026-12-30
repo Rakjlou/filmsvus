@@ -1,6 +1,6 @@
 # Films vus — le carnet de Fleur & Noé
 
-Node **26.5** conseillé (minimum 24), npm, SQLite intégré à Node ; aucun serveur de base à installer.
+Node **26.15** conseillé (minimum 24), npm, SQLite intégré à Node ; aucun serveur de base à installer.
 Les fichiers TypeScript ESM sont exécutés directement par Node, sans compilation ni chargeur.
 
 ```powershell
