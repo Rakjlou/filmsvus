@@ -34,9 +34,9 @@ Carnet des films vus par un couple (Fleur & Noé), importé de leur Google Sheet
 - **Spécification validée** : `docs/PLAN.md`.
 - **Arborescence** : `server/` (db, import, repo, routes, services), `scripts/` (dev, import-xlsx, hydrate), `web/` (pages, components), `tests/` (`node:test`, réseau entièrement simulé, fixtures dans `tests/fixtures/`).
 
-Déploiement : application gérée par nginx-site ≥ 1.1 via `deploy/manage.sh` ; guide dans `deploy/INSTALL.md`.
-La version Node du VPS est fixée par `.node-version` ; données dans `/home/filmsvus/data/`, hors du checkout.
-La connexion applicative protège toutes les écritures, la recherche et le budget OMDb ; la basic auth nginx est retirée par les hooks de déploiement.
+Déploiement : application gérée par rak, avec `rak.toml`, `deploy/build.sh` et `deploy/run.sh` ; guide dans `deploy/INSTALL.md`.
+La version Node du VPS est fixée par `.node-version` ; données dans `/srv/apps/filmsvus/data/`, hors du code.
+La connexion applicative protège toutes les écritures, la recherche et le budget OMDb.
 Les cookies non signés sont gérés par `@fastify/cookie` (`request.cookies`, `reply.setCookie` / `reply.clearCookie`).
 `@fastify/rate-limit`, enregistré avec `global: false`, limite uniquement `POST /api/auth/login`
 à 10 requêtes par IP (`request.ip`) sur 15 minutes, toutes tentatives comprises, sans limite

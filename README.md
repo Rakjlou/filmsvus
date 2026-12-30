@@ -175,6 +175,5 @@ Le test du vrai classeur lit `data/source/filmsvus.xlsx` en lecture seule.
 ## Déploiement
 
 Le [guide de déploiement](deploy/INSTALL.md) décrit l'installation sur Debian avec
-nginx-site ≥ 1.1 : Node local au projet, systemd, données hors du checkout et
-lecture publique et connexion applicative pour l'édition. Le hook retire
-l'ancienne basic auth nginx ; les comptes se créent avec la CLI après l'import.
+[rak](https://github.com/Rakjlou/rak) : Node propre à chaque version, données hors du code,
+lecture publique et connexion applicative pour l'édition. Les comptes se créent avec la CLI.
